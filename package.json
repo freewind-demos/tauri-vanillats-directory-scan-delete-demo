@@ -1,0 +1,26 @@
+{
+  "name": "tauri-vanillats-directory-scan-delete-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host --open",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "tauri:android:dev": "PATH=\"$HOME/.cargo/bin:$PATH\" tauri android dev",
+    "tauri:android:build": "PATH=\"$HOME/.cargo/bin:$PATH\" ANDROID_HOME=\"${ANDROID_HOME:-$HOME/Library/Android/sdk}\" tauri android build"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.10.1",
+    "@tauri-apps/plugin-dialog": "^2.6.0",
+    "@tauri-apps/plugin-fs": "^2.4.5"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.10.1",
+    "typescript": "~5.9.3",
+    "vite": "^8.0.1"
+  }
+}

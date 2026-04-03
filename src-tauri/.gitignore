@@ -1,0 +1,5 @@
+# Cargo（相对本目录）
+/target/
+
+# Tauri CLI 生成的 schema；构建时可再生成，避免与多平台 ACL 草稿冲突时可忽略
+/gen/schemas

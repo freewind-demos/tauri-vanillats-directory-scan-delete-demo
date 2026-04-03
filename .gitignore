@@ -1,0 +1,43 @@
+# Node / 前端
+node_modules/
+dist/
+dist-ssr/
+*.local
+.pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+logs/
+*.log
+
+# Vite / TypeScript
+*.tsbuildinfo
+
+# 环境变量（允许保留示例：!.env.example）
+.env
+.env.*
+!.env.example
+
+# Tauri — Rust 编译产物
+src-tauri/target/
+
+# Android NDK / CMake 等（若出现在 gen/android 外）
+.externalNativeBuild/
+.cxx/
+
+# 覆盖率与缓存
+coverage/
+.cache/
+
+# 编辑器与 OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
